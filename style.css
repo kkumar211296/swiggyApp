@@ -1,0 +1,146 @@
+/* Reset and Font Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'ProximaNova', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #e9ecef;
+    display: flex;
+    justify-content: flex-end; /* Places drawer on the right side of the screen */
+    min-height: 100vh;
+}
+
+/* Main Drawer Styling */
+.login-drawer {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 450px;
+    height: 100vh;
+    padding: 40px;
+    box-shadow: -2px 0 20px rgba(0, 0, 0, 0.1);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Close Icon Button */
+.close-btn {
+    font-size: 30px;
+    color: #3d4152;
+    cursor: pointer;
+    margin-bottom: 30px;
+    align-self: flex-start;
+}
+
+/* Drawer Header Content */
+.drawer-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.header-text h2 {
+    font-size: 30px;
+    font-weight: 600;
+    color: #282c3f;
+    margin-bottom: 6px;
+}
+
+.header-text p {
+    font-size: 14px;
+    color: #686b78;
+}
+
+.orange-link {
+    color: #fc8019;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.header-image img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Floating Label Form Fields */
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.input-container {
+    position: relative;
+    border: 1px solid #d4d5d9;
+    height: 70px;
+}
+
+.input-container input {
+    width: 100%;
+    height: 100%;
+    padding: 26px 16px 10px;
+    border: none;
+    outline: none;
+    font-size: 17px;
+    color: #282c3f;
+    font-weight: 500;
+}
+
+.input-container label {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #93959f;
+    font-size: 16px;
+    transition: all 0.2s ease;
+    pointer-events: none;
+}
+
+/* Floating Label Animation States */
+.input-container input:focus ~ label,
+.input-container input:not(:placeholder-shown) ~ label {
+    top: 18px;
+    font-size: 12px;
+    color: #7e808c;
+}
+
+/* Orange Submit Button Styling */
+.login-submit-btn {
+    background-color: #fc8019;
+    color: #ffffff;
+    border: none;
+    padding: 18px;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.12);
+    margin-top: 10px;
+}
+
+.login-submit-btn:hover {
+    background-color: #e06c11;
+}
+
+/* Legal Terms Text Footer */
+.terms-text {
+    font-size: 12px;
+    color: #686b78;
+    margin-top: 12px;
+    line-height: 1.5;
+    font-weight: 500;
+}
+
+.terms-text a {
+    color: #282c3f;
+    text-decoration: none;
+    font-weight: 600;
+}
+
